@@ -1,0 +1,6 @@
+{
+  "name": "Chic Direction",
+  "description": "소상공인을 위한 프리미엄 마케팅 자동화 및 성과 기반 1:1 밀착 대행 솔루션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
